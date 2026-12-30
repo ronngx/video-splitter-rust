@@ -1,0 +1,17 @@
+[package]
+name = "video-splitter-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Batch lossless video splitter with size guarantees (MiB based)"
+license = "MIT"
+
+[lib]
+name = "video_splitter_rust"
+path = "src/lib.rs"
+
+[[bin]]
+name = "video-splitter"
+path = "src/bin/video_splitter_gui.rs"
+
+[profile.release]
+opt-level = 3
